@@ -1,4 +1,6 @@
-docker pull mongo
+First you should install docker on your machine 
+> docker pull mongo
+
 
 create network
 docker network create my-mongo-cluster
